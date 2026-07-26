@@ -1,0 +1,11 @@
+# Arquivos de configuração local com suas chaves de API
+config.js
+.env
+
+# Pastas de dependências (caso venha a instalar o Vite/npm depois)
+node_modules/
+dist/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
